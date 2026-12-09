@@ -15,19 +15,14 @@
     "cf-typegen": "wrangler types"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "14.4.9",
+    "@astrojs/cloudflare": "14.4.10",
     "@fontsource/nunito-sans": "^5.3.0",
-    "astro": "7.4.13"
+    "astro": "7.4.14"
   },
   "devDependencies": {
-    "wrangler": "4.168.0"
+    "wrangler": "4.170.0"
   },
   "overrides": {
     "vite": "^8"
-  },
-  "pnpm": {
-    "overrides": {
-      "@cloudflare/vite-plugin": "1.70.2"
-    }
   }
 }
